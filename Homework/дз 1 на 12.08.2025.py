@@ -1,0 +1,5 @@
+line = input("Введите строку: ").strip()
+line = line.replace(' ', '_').replace('а', 'o')
+print(f"Первыв вывод результата: {line}")
+line = line.split("_")
+print(f"Второй вывод результата: {line}")
